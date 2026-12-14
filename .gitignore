@@ -1,0 +1,7 @@
+SIMDE-Simulator/
+SIMDE-web/
+SIMDE tool/
+SIMDE tool.zip
+*.tmp
+.DS_Store
+Thumbs.db
